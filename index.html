@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>дз paint</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="container__brush">
+            <img onclick="choseBrush('small')" class="brush" id='small-brush' src="./imgs/brush-svgrepo-com (1).svg"
+                alt="">
+            <img onclick="choseBrush('medium')" class="brush" id='medium-brush' src="./imgs/brush-svgrepo-com (1).svg"
+                alt="">
+            <img onclick="choseBrush('big')" class="brush" id='big-brush' src="./imgs/brush-svgrepo-com (1).svg" alt="">
+        </div>
+        <div class="container__content">
+            <div class="container__content-color">
+                <div class="color" id="white"></div>
+                <div class="color" id="black"></div>
+                <div class="color" id="red"></div>
+                <div class="color" id="green"></div>
+                <div class="color" id="blue"></div>
+                <div class="color" id="yellow"></div>
+                <img id="bucket" src="./imgs/paint-bucket-svgrepo-com.svg" alt="">
+            </div>
+            <div class="container__content-canvas">
+
+            </div>
+            <div class="footer">
+                <img id="eraser" src="./imgs/eraser-1-svgrepo-com.svg" alt="">
+                <button id="erase__all"> Стереть всё</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
